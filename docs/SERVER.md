@@ -37,7 +37,7 @@ On the server, as a user who can use `sudo`:
 sudo tailscale up
 # 2. Argus. The repository is private: sign in to GitHub first (the gh tool, or a deploy key).
 sudo apt install git gh && gh auth login
-gh repo clone SandeepSrivatsava/A.R.G.U.S argus && cd argus
+gh repo clone SandeepSingaraju/A.R.G.U.S argus && cd argus
 sudo scripts/setup_server.sh
 ```
 
