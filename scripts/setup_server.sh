@@ -2,7 +2,7 @@
 # Argus server mode: a small always-on Linux machine (a cloud server for a few dollars a month) so Argus
 # answers your phone and sends your reminders when the Mac is off or far away. On Debian 12+ or Ubuntu 24.04+:
 #
-#   git clone https://github.com/SandeepSrivatsava/A.R.G.U.S argus && cd argus && sudo scripts/setup_server.sh
+#   git clone https://github.com/SandeepSingaraju/A.R.G.U.S argus && cd argus && sudo scripts/setup_server.sh
 #
 # It checks Tailscale is connected (the phone reaches Argus only through Tailscale), copies Argus to
 # /opt/argus (owned by root, read-only to Argus), creates a locked-down "argus" user whose data and keys
@@ -260,7 +260,7 @@ else
   cat > "$UNIT" <<EOF
 [Unit]
 Description=Argus assistant (server mode)
-Documentation=https://github.com/SandeepSrivatsava/A.R.G.U.S/blob/main/docs/SERVER.md
+Documentation=https://github.com/SandeepSingaraju/A.R.G.U.S/blob/main/docs/SERVER.md
 Wants=network-online.target tailscaled.service
 After=network-online.target tailscaled.service
 
