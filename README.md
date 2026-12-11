@@ -506,7 +506,7 @@ phone on its own, or on a small always-on Linux server.
 ## Install
 
 ```bash
-git clone https://github.com/SandeepSrivatsava/A.R.G.U.S.git ~/argus
+git clone https://github.com/SandeepSingaraju/A.R.G.U.S.git ~/argus
 cd ~/argus
 ./setup.sh
 ```
