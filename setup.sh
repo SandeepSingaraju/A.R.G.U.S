@@ -759,7 +759,7 @@ EOF
 if [ "$PHONE" = android ]; then
   cat <<EOF
   - ${B}Next, the Android phone${N} (docs/ANDROID.md): install Termux and Termux:API from F-Droid, then in Termux:
-        pkg install git gh && gh auth login && gh repo clone SandeepSrivatsava/A.R.G.U.S argus && cd argus && ./setup.sh
+        pkg install git gh && gh auth login && gh repo clone SandeepSingaraju/A.R.G.U.S argus && cd argus && ./setup.sh
     That puts Argus on the phone itself: texts, WhatsApp, notifications, live traffic, push-to-talk.
   - Talk to this Mac from the phone too (HTTP Shortcuts): docs/ANDROID.md$GATEWAY_NOTE
   - Calls from your own number need an iPhone; on Android, Argus opens the dialer for you.
