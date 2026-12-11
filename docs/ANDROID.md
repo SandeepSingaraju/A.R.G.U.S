@@ -34,7 +34,7 @@ apps). Phone calls from your own number by Argus need an iPhone and the Mac.
    ```bash
    pkg install git gh
    gh auth login                      # choose GitHub.com, HTTPS, and log in with a browser
-   gh repo clone SandeepSrivatsava/A.R.G.U.S argus
+   gh repo clone SandeepSingaraju/A.R.G.U.S argus
    cd argus && ./setup.sh
    ```
 
